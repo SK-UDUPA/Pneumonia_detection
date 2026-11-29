@@ -1,3 +1,4 @@
-﻿@echo off
-streamlit run app.py
+batch
+@echo off
+python -m streamlit run app.py
 pause
