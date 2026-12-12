@@ -1,5 +1,67 @@
+# Data
 data/
+*.csv
+
+# Model weights
 models/*.pth
+models/*.pt
+*.onnx
+
+# Outputs
 outputs/
+*.json
+*.png
+*.jpg
+*.jpeg
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+wandb/
+.tensorboard/
+
+# Environment
+.env
+.env.local
+*.env
+
+# Kaggle
+kaggle.json
+.kaggle/
+
+# Checkpoints
+*.ckpt
+checkpoints/
